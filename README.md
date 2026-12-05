@@ -1,5 +1,7 @@
 # Email Marketing
 
+> **Aplicação online:** [https://mvneves-dev.github.io/email-marketing-com-i-a/](https://mvneves-dev.github.io/email-marketing-com-i-a/)
+
 Gerencie listas com consentimento, segmente destinatários, redija e revise campanhas com nota de entregue e controle a fila diária de envios localmente.
 
 [![React](https://img.shields.io/badge/React-18.3.1-61DAFB?logo=react&logoColor=white)](https://react.dev/)
